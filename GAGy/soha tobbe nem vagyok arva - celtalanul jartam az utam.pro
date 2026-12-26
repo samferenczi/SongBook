@@ -1,35 +1,37 @@
 {title:Soha többé nem vagyok árva}
 {subtitle:Céltalanul jártam az utam}
-{key:F}
+{key:E}
+[E]
+
 {comment:<Intro>}
-[F] [Bb] [F] [Bb]
+[E] [A] [E] [A]
 
 {comment:<Verse 1>}
-[F] Céltalanul jártam az utam, [Gm7] mindenemet eltéko[F/A]zoltam
-[Bb] Kerestem a [F/A]boldogságot de [Gm]nem találtam [C]meg
+[E] Céltalanul jártam az utam, [F#m7] mindenemet eltéko[E/G#]zoltam
+[A] Kerestem a [E/G#]boldogságot de [F#m]nem találtam [B]meg
 
 {comment:<Verse 2>}
-[G] De egy napon eljöttél értem, [Em] szereteted felemelt engem
-[C] Befogadtál [G/B]engem, és így [Am]teljessé let[D]tem
+[F#] De egy napon eljöttél értem, [D#m] szereteted felemelt engem
+[B] Befogadtál [F#/A#]engem, és így [G#m]teljessé let[C#]tem
 
 {comment:<PreChorus>}
-[Eb] Te lelkem [F]biztos pontja, [Dm]kősziklája [Gm]vagy
-[Eb] Csak Benned [F]bízik szívem, [Dm]nincs más Iste[G]nem
+[D] Te lelkem [E]biztos pontja, [C#m]kősziklája [F#m]vagy
+[D] Csak Benned [E]bízik szívem, [C#m]nincs más Iste[F#]nem
 
 {comment:<Chorus>}
 {start_of_chorus}
-[C] Soha többé nem vagyok árva, [Dm] befogadtál engem h[C/E]ázadba
-[F] Te Atyám l[C/E]ettél, örök[Dm]ké Tiéd va[G]gyok
-[C] Boldog vagyok Benned, Istenem, [Dm] szívemet teljess[C/E]é tetted
-[F] Az éle[C/E]temnek [Dm]újra célja [G]lett
+[B] Soha többé nem vagyok árva, [C#m] befogadtál engem h[B/D#]ázadba
+[E] Te Atyám l[B/D#]ettél, örök[C#m]ké Tiéd va[F#]gyok
+[B] Boldog vagyok Benned, Istenem, [C#m] szívemet teljess[B/D#]é tetted
+[E] Az éle[B/D#]temnek [C#m]újra célja [F#]lett
 {end_of_chorus}
 
 {comment:<Interlude>}
-[Bb] [F/A] [C]
+[A] [E/G#] [B]
 
 {comment:<Outro>}
-[F/A] [G/B] [F] [F/A] [G] [F] [C]
+[E/G#] [F#/A#] [E] [E/G#] [F#] [E] [B]
 
-[F]
 /{/comment:Capo: }
-{comment:// Mi Bendición | Fabricio Alvarando | Lajhó Ruben}
+{comment:// Mi Bendición | Fabricio Alvarando
+# Lajhó Ruben | Dics-Suli [F]

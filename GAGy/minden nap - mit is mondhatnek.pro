@@ -1,33 +1,32 @@
 {title:Minden nap}
 {subtitle:Mit is mondhatnék}
 {Capo-Guitar:2}
-{key:B}
-[B]
+{key:A}
+[A]
 
 {comment:<Verse 1>}
-[E]Mit is [B]mondhatnék?[G#m] Te vagy, ki [F#]megváltottál
-[E]Drága [B]véreddel[G#m] hófeh[F#]érre mostál
-[E]Minde[B]nem lettél,[G#m] Tiéd az [F#]egész lényem
-[E]Ég a [B]tűz bennem,[G#m] csak [F#]Érted élek már!
+[D]Mit is [A]mondhatnék?[F#m] Te vagy, ki [E]megváltottál
+[D]Drága [A]véreddel[F#m] hófeh[E]érre mostál
+[D]Minde[A]nem lettél,[F#m] Tiéd az [E]egész lényem
+[D]Ég a [A]tűz bennem,[F#m] csak [E]Érted élek már!
 
 {comment:<Verse 2>}
-[E]Minden [B]nap, Uram,[G#m] ráállo[F#]k igédre
-[E]Té[B]ged hívlak,[G#m] légy a [F#]segítségem
-[E]Vezess [B]hát engem[G#m] tovább a [F#]keskeny úton
-[E]Add, hogy [B]életem[G#m] a világban [F#]tüzet gyújtson!
+[D]Minden [A]nap, Uram,[F#m] ráállo[E]k igédre
+[D]Té[A]ged hívlak,[F#m] légy a [E]segítségem
+[D]Vezess [A]hát engem[F#m] tovább a [E]keskeny úton
+[D]Add, hogy [A]életem[F#m] a világban [E]tüzet gyújtson!
 
 {comment:<Chorus>}
 {start_of_chorus}
-[B]Minden [E]nap csak [G#m]Érted [F#]élek
-[B]Minden [E]nap kö[G#m]vetlek [F#]Téged
-[B]Minden [E]nap Ve[G#m]led jár[F#]ok, Uram!
+[A]Minden [D]nap csak [F#m]Érted [E]élek
+[A]Minden [D]nap kö[F#m]vetlek [E]Téged
+[A]Minden [D]nap Ve[F#m]led jár[E]ok, Uram!
 {end_of_chorus}
 
 {comment:<Bridge>}
-[B]Érted é[E]lek mi[G#m]nden na[F#]p
-[B]Érted é[E]lek mi[G#m]nden na[F#]p
-[B]Érted é[E]lek mi[G#m]nden na[F#]p, Uram!
+[A]Érted é[D]lek mi[F#m]nden na[E]p
+[A]Érted é[D]lek mi[F#m]nden na[E]p
+[A]Érted é[D]lek mi[F#m]nden na[E]p, Uram!
 
 {comment:// Everyday}
-# Joel Houston (Hillsong) | Pintér Béla
-# B
+# Joel Houston (Hillsong) [B] | Pintér Béla

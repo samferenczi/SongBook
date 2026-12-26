@@ -1,6 +1,8 @@
 {title:Kiáltunk Hozzád}
 {subtitle:Ó Urunk felkiáltunk kegyelmedért}
 {key:G}
+[G]
+
 {comment:<Intro>}
 [Em] [G] [D] [Am]
 

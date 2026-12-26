@@ -1,6 +1,9 @@
 {title:A Menny leszáll}
 {subtitle:Mondd hova tart az életed}
+{Capo-Guitar:2}
 {key:A}
+[A]
+
 {comment:<Verse 1>}
 [A5] Mondd, hova [D9]tart az életed[E4]? A magas [F#m7]kábít, nem enged
 [A5] Ha hegyek, [D9]völgyek törnek rád[E4], az Ő [F#m7]szeretete megtalál
@@ -19,8 +22,6 @@
 [A5] Trónod elé most le[D9]borulok, mindaz, '[E4]mi vagyok, Uram, [F#m7]fogadd el tőlem
 [A5] Árassz el újra sze[D9]relmeddel, lelkem [E4]táncra kel, és [F#m7]szárnyal Veled
 
-[A]
-Capo: 2 (->G)
 {comment:// Touch The Sky (Hillsong)}
 # Joel Houston, Dylan Thomas, Michael Guy Chislett | Seprenyi Adél
 {tag: Énekes füzet}

@@ -1,6 +1,9 @@
 {title:Hófehér karácsony éj}
 {subtitle:Az utcán lámpák fénye ég}
+{Capo-Guitar:2}
 {key:D}
+[D]
+
 {comment:<Intro>}
 [D]
 
@@ -24,6 +27,4 @@ Az a [D]különleges hangulat ilyenkor mindig magával ragad
 [D]Bezártak régen az üzletek, és az utcán nem járnak emberek
 Az [G]utolsó busz is elment régen, cs[A]illagok gyúlnak a sötét éjben
 
-[D]
-Capo: 2 (->C)
-{comment://}
+{comment:// Pintér Béla}

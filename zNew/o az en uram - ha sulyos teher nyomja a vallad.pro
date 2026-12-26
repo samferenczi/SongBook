@@ -1,6 +1,8 @@
 {title:Ő az én Uram}
 {subtitle:Ha súlyos teher nyomja a vállad}
-{key:Bb}
+{key:Gm}
+[Gm]
+
 {comment:<Intro>}
 [Bb] [D7] [Gm] [Eb]
 
@@ -32,7 +34,4 @@ Királyok Királya!...
 Jézusról éneklem...
 Minden tisztelet Őt illeti meg...
 
-[Bb]
-{comment:That's My Lord - Lenny LeBlanc, Lindell Cooley}
-
-{comment://}
+{comment:// That's My Lord - Lenny LeBlanc, Lindell Cooley}

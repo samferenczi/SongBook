@@ -1,10 +1,11 @@
 {title:Ég a gyertya ég}
 {subtitle:}
-{key:}
-É[D]g a gyertya ég,
+{key:C}
+
+É[C]g a gyertya ég,
 el ne aludjék,
 szíveinkből a szeretet
-[G]ki ne a[A]ludjék[D].
+[F]ki ne a[G]ludjék[C].
 
 Ég a gyertya ég,
 el ne aludjék,

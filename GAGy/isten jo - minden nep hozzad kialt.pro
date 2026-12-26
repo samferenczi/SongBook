@@ -1,5 +1,6 @@
 {title:Isten jó}
 {subtitle:Minden nép Hozzád kiált}
+{Capo-Guitar:2}
 {key:A}
 [A]
 
@@ -34,4 +35,3 @@ Az [F#m7]Úr tö[E]kéle[D]tes! [F#m7] [E]
 {comment:// God Is Great (Hillsong)}
 {comment:// | Marty Sampson (Hillsong) | Pintér Béla}
 {tag: Énekes füzet}
-# A

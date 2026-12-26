@@ -1,7 +1,7 @@
 {title:Lelkünk az Urat várja}
 {subtitle:Lelkünk az Urat várja}
-{key:G}
-[G]
+{key:Em}
+[Em]
 
 {comment:<Verse>}
 [Em] [F#7]

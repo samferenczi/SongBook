@@ -1,7 +1,10 @@
 {title:Ő a szívem királya}
 {subtitle:Tudom hogy értem jöttél}
+{Capo-Guitar:4}
 {key:E}
-{comment:<Intro>}
+[E]
+
+{comment:<Intro | 6/8>}
 [C#m] [B/D#] [E]
 
 {comment:<Verse1>}
@@ -34,6 +37,4 @@ Kezed feléd nyújtva éneklem, Te élsz bennem, Úr Jézus
 [E] [B/F#] [C#m7] [Aadd9]
 Kezedbe teszem le az életem, dicsőítsen, Úr jézus
 
-[E]
-Capo: 4 (->C)
 {comment:// My King Forever (Bethel)}

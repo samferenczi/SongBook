@@ -5,13 +5,13 @@
 [Ab]
 
 {comment:<Verse 1>}
-[Fm] Hogy bízhat[Eb4]tál rám oly kin[DbM7]cset, [Ab/C] mit angyalo[Fm]k sem kapnak [Eb]meg?
-[Fm] Féltőn hív[Eb4]tál, itt állok [DbM7]hát, [Ab/C] Isten kirá[Fm]lyi trónjá[Eb]nál
+[Fm] Hogy bízhat[Eb4]tál rám oly kin[Dbmaj7]cset, [Ab/C] mit angyalo[Fm]k sem kapnak [Eb]meg?
+[Fm] Féltőn hív[Eb4]tál, itt állok [Dbmaj7]hát, [Ab/C] Isten kirá[Fm]lyi trónjá[Eb]nál
 És [Ab/C]int felé[Db]m két [Eb]sebzett [Fm]kéz, [Db] a Megvál[Eb4]tó karjába [Ab]zár! [Ab4] [Ab] [Eb/G]
 
 {comment:<Verse 2>}
-[Fm] Ha szíved [Eb4]vádlás döfné [DbM7]át, [Ab/C] ha Sátán [Fm]bűnömmel kí[Eb]sért
-[Fm] Egy szó, és [Eb4]gyászom szétreb[DbM7]ben, [Ab/C] az Úr van i[Fm]tt az Egyet[Eb]len
+[Fm] Ha szíved [Eb4]vádlás döfné [Dbmaj7]át, [Ab/C] ha Sátán [Fm]bűnömmel kí[Eb]sért
+[Fm] Egy szó, és [Eb4]gyászom szétreb[Dbmaj7]ben, [Ab/C] az Úr van i[Fm]tt az Egyet[Eb]len
 Ó, [Ab/C]áldom [Db]Őt, ki [Eb]küzd és [Fm]győz, [Db] biztos bás[Eb4]tya lelkem vá[Ab]rán [Ab4] [Ab] [Eb/G]
 
 {comment:<Chorus>}
@@ -21,8 +21,8 @@
 {end_of_chorus}
 
 {comment:<Verse 3>}
-[Fm] A feltá[Eb4]madt Jézust lá[DbM7]tom, [Ab/C] meghalt ér[Fm]tem, hogy megvált[Eb]son
-[Fm] Ártatlan [Eb4]bűntelen szent[DbM7]ség, [Ab/C] szépség, mit [Fm]szem nem látott [Eb]még
+[Fm] A feltá[Eb4]madt Jézust lá[Dbmaj7]tom, [Ab/C] meghalt ér[Fm]tem, hogy megvált[Eb]son
+[Fm] Ártatlan [Eb4]bűntelen szent[Dbmaj7]ség, [Ab/C] szépség, mit [Fm]szem nem látott [Eb]még
 Ó száz [Ab/C]és száz [Db]szó, száz [Eb]és száz [Fm]dal [Db] nem írhat[Eb4]ja le fensé[Ab]gét [Ab4] [Ab] [Eb/G]
 
 {comment:<Instrumental>}
