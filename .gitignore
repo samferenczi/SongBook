@@ -2,4 +2,6 @@
 *.lst
 *.pdf
 *.zip
+
+_git-init.ps1
 desktop.ini
