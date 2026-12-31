@@ -1,6 +1,8 @@
 *.log
 *.lst
 *.pdf
+*.ppt
+*.pptx
 *.zip
 
 _git-init.ps1
